@@ -1,0 +1,13 @@
+# GIT Initial Configuration:
+- Install Git on your windows machine.
+- Launch Git Bash CLI
+  - Type this command to list config values:
+    - <code>git config --list</code>
+    - <code>git config user.email "\<YOU EMAIL HERE\>"</code>
+    - <code>git config user.name "\<YOU USERNAME HERE\>"</code>
+  - Initialize a git repo or clone an exisiting repo:
+    - <code>git init hello_world</code>
+    - <code>git clone https://github.com/alex-aleyan/hello_world.git</code>
+      - If the above cloning fails, you might have to configure proxy:
+        - Launch cmd and type: <code>reg query "HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings" | find /i "proxyserver"</code>
+        - In Git Bash Terminal, configure the proxy: <code>git config --global http.proxy \<PROXY\>:\<PORT\></code>
